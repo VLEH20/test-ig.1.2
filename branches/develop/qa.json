@@ -1,0 +1,20 @@
+{
+  "url" : "https://pub.regionstockholm.se/fhir/implementationguide/template/ImplementationGuide/regionstockholm.example.template",
+  "name" : "RegionStockholmFHIRIGTemplate",
+  "title" : "Region Stockholm FHIR Implementation Guide Template",
+  "description" : "Template for Region Stockholm FHIR Implementation Guides.",
+  "status" : "draft",
+  "package-id" : "regionstockholm.example.template",
+  "ig-ver" : "0.1.0",
+  "date" : "Fri, 18 Dec, 2026 14:04:40 +0000",
+  "dateISO8601" : "2026-12-18T14:04:40+00:00",
+  "errs" : 0,
+  "warnings" : 0,
+  "hints" : 5,
+  "broken-links" : 0,
+  "suppressed-hints" : 0,
+  "suppressed-warnings" : 4,
+  "version" : "4.0.1",
+  "tool" : "6.0.0-snapshot1 (3)",
+  "maxMemory" : 866019808
+}
