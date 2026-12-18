@@ -4,7 +4,7 @@
 
 Profil: [Example Patient](StructureDefinition-ExamplePatient.md)
 
-Alex Example (official) Unknown, Födelsedatum: 1980-01-01 ( https://example.org/identifier/patient-id#example-123)
+Viktor Eek (official) (inget angivet kön), Födelsedatum: 1980-01-01 ( https://example.org/identifier/patient-id#example-123)
 
 -------
 
@@ -25,10 +25,9 @@ Alex Example (official) Unknown, Födelsedatum: 1980-01-01 ( https://example.org
   }],
   "name" : [{
     "use" : "official",
-    "family" : "Example",
-    "given" : ["Alex"]
+    "family" : "Eek",
+    "given" : ["Viktor"]
   }],
-  "gender" : "unknown",
   "birthDate" : "1980-01-01"
 }
 
