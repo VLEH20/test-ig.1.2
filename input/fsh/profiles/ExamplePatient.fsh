@@ -12,5 +12,5 @@ Description: "A minimal example profile demonstrating how to define a FHIR profi
 * name MS
 * name.family MS
 * name.given MS
-* gender MS
+* gender 0..0
 * birthDate MS
