@@ -65,7 +65,7 @@ Andra representationer av profilen: [CSV](../StructureDefinition-ExamplePatient.
   "name" : "ExamplePatient",
   "title" : "Example Patient",
   "status" : "draft",
-  "date" : "2026-12-18T14:04:40+00:00",
+  "date" : "2026-12-21T09:04:49+00:00",
   "publisher" : "Region Stockholm",
   "contact" : [{
     "name" : "Region Stockholm",
@@ -141,7 +141,7 @@ Andra representationer av profilen: [CSV](../StructureDefinition-ExamplePatient.
     {
       "id" : "Patient.gender",
       "path" : "Patient.gender",
-      "mustSupport" : true
+      "max" : "0"
     },
     {
       "id" : "Patient.birthDate",
